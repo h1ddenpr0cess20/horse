@@ -1,5 +1,5 @@
-import { createAudio } from 'madness-engine/audio';
-import { createBand } from 'madness-engine/music/band.rocknroller-iii';
+import { createAudio } from 'madness-classics/audio';
+import { createBand } from 'madness-classics/music/band.rocknroller-iii';
 
 /**
  * The sound, all made on the spot: the dribble, the swish, the clank off the

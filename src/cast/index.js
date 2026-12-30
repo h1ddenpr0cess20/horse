@@ -1,4 +1,4 @@
-import { person } from 'madness-engine/characters/person';
+import { person } from 'madness-classics/characters/person';
 import dario from './dario.js';
 import sam from './sam.js';
 import elon from './elon.js';

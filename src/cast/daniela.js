@@ -1,5 +1,5 @@
-import { cloth } from 'madness-engine/characters/person';
-import { longHair } from 'madness-engine/characters/metalwear';
+import { cloth } from 'madness-classics/characters/person';
+import { longHair } from 'madness-classics/characters/metalwear';
 import { chain, mixHex } from './looks.js';
 
 /**
