@@ -1,4 +1,4 @@
-import { hold } from 'madness-engine/characters/person';
+import { hold } from 'madness-classics/characters/person';
 
 /**
  * How the cast play ball, on top of the engine's own clips (idle, walk,
